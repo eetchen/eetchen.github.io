@@ -42,6 +42,8 @@ Dr. Tao Chen, the PI of the Embedded Vision Lab, received his Ph.D. from Nanyang
 </center>
 
 # News
+**2026.06** We have two papers accepted by the European Conference on Computer Vision (ECCV) 2026!They are "CurveStream:Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management" by Chao Wang, and "Trust Your Instincts:Confidence-Driven Test-Time RL for Vision-Language-Action Models" by Siyao Chen.
+ 
 **2026.05** We have four papers accepted by International Conference on Machine Learning (ICML)! They are "FRISM:Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision–Language Models" by Chenyu Huang, "Beyond Gemini-3-Pro:Revisiting LLM Routing and Aggregation at Scale" by Shengji Tang & Peng Ye, "MME-Reasoning:A Broad-Spectrum Benchmark for Evaluating Logical Reasoning in MLLMs" by Jiakang Yuan, and "HiPhO:How Far Are (M)LLMs from Humans in the Latest High School Physics Olympiad Benchmark?" by Peng Ye et al.
 
 **2026.04** It is glad to announce that our paper "Bi3D++:Hybrid Bi-domain Active Learning for Cross-domain 3D Object Detection" by Jiakang Yuan is accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (T-PAMI).
