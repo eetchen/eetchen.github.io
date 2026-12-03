@@ -42,6 +42,8 @@ Dr. Tao Chen, the PI of the Embedded Vision Lab, received his Ph.D. from Nanyang
 </center>
 
 # News
+**2026.12** It is glad to announce that our two papers "S-GAP: Saliency-Stratified Group Alignment via Permutations for Efficient LLM Prefill with N:M Activation Sparsity" by Maosen Zhao and "DHCG: Dynamic Construction of Hierarchical Collaboration Graphs for LLM-Based Multi-Agent Reasoning" by Jie Ren are accepted by Association for the Advancement of Artificial Intelligence (AAAI).
+
 **2026.09** We have five papers accepted by the Conference on Neural Information Processing Systems (NeurIPS) 2026! They are "Learning to Explore with Parameter-Space Noise: A Deep Dive into Parameter-Space Noise for Reinforcement Learning with Verifiable Rewards" by Bizhe Bai et al.; "FreshMem: Brain-Inspired Frequency-Space Hybrid Memory for Streaming Video Understanding" by Kangcong Li et al.; "Dual-Pronged LoRA: Achieving Near-Zero Forgetting and High-Performance Adaptation for MLLMs" by Jingqi Ye et al.; "ConfDet: Learning Reliable Confidence for MLLM-based Detection" by Xuanjie Mao et al.; and "StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering" by Ming Xie et al.
 
 **2026.06** We have two papers accepted by the European Conference on Computer Vision (ECCV) 2026!They are "CurveStream:Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management" by Chao Wang, and "Trust Your Instincts:Confidence-Driven Test-Time RL for Vision-Language-Action Models" by Siyao Chen.
