@@ -42,7 +42,7 @@ Dr. Tao Chen, the PI of the Embedded Vision Lab, received his Ph.D. from Nanyang
 </center>
 
 # News
-**2026.12** We have two papers accepted by International Conference on Learning Representations (ICLR) 2026! They are “1Step-WAM: You World Action Model but Faster using One Step Action Generation” by Rundong Su et al and “AdaUpMoE: Adaptive Fine-grained Compression of Upcycled MoE Models” by Wentao Li et al.
+**2026.12** We have two papers accepted by International Conference on Learning Representations (ICLR) 2027! They are “1Step-WAM: You World Action Model but Faster using One Step Action Generation” by Rundong Su et al and “AdaUpMoE: Adaptive Fine-grained Compression of Upcycled MoE Models” by Wentao Li et al.
 
 **2026.12** It is glad to announce that our two papers "S-GAP: Saliency-Stratified Group Alignment via Permutations for Efficient LLM Prefill with N:M Activation Sparsity" by Maosen Zhao and "DHCG: Dynamic Construction of Hierarchical Collaboration Graphs for LLM-Based Multi-Agent Reasoning" by Jie Ren are accepted by Association for the Advancement of Artificial Intelligence (AAAI).
 
